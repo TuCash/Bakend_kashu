@@ -30,7 +30,6 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### Application Properties ###
 # Solo ignorar archivos con credenciales locales específicas
@@ -62,3 +61,5 @@ DOCUMENTACION-COMPLETA.md
 Procfile
 system.properties
 
+config.bat
+node_modules
